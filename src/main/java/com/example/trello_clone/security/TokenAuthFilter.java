@@ -26,6 +26,12 @@ public class TokenAuthFilter extends OncePerRequestFilter {
         String path = request.getRequestURI();
         return path.equals("/auth/register")
                 || path.equals("/auth/login")
+                || path.equals("/")
+                || path.equals("/index.html")
+                || path.equals("/app.js")
+                || path.equals("/style.css")
+                || path.equals("/favicon.ico")
+                || path.startsWith("/ws")
                 || path.startsWith("/h2-console");
     }
 

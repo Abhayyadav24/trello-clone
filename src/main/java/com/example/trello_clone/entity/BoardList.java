@@ -13,7 +13,7 @@ public class BoardList {
 
     private String name;
 
-    private int position;
+    private double position;
 
     private boolean archived = false;
 
@@ -26,8 +26,8 @@ public class BoardList {
     public String getName() { return name; }
     public void setName(String name) { this.name = name; }
 
-    public int getPosition() { return position; }
-    public void setPosition(int position) { this.position = position; }
+    public double getPosition() { return position; }
+    public void setPosition(double position) { this.position = position; }
 
     public boolean isArchived() { return archived; }
     public void setArchived(boolean archived) { this.archived = archived; }
