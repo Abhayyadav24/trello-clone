@@ -164,4 +164,12 @@ class RbacPermissionTest {
         mvc.perform(delete("/workspaces/" + wsId).header("Authorization", "Bearer " + ownerTok))
                 .andExpect(status().isNoContent());
     }
+
+    @Test
+    void staticFrontendAssetsAreServedWithoutToken() throws Exception {
+        mvc.perform(get("/")).andExpect(status().isOk());
+        mvc.perform(get("/index.html")).andExpect(status().isOk());
+        mvc.perform(get("/style.css")).andExpect(status().isOk());
+        mvc.perform(get("/app.js")).andExpect(status().isOk());
+    }
 }
